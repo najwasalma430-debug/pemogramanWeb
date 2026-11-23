@@ -248,6 +248,23 @@ footer {
     font-size: 0.85rem;
 }
 
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* wadah 2 kolom {layout form & info studio */
+.contact-form-card {
+    flex: 2 1 500px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+}
+
 .form-fieldset {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -261,10 +278,57 @@ footer {
     color: var(--primary-color);
     padding: 0 10px;
     font-size: 1.05rem;
+    background-color: #fafafa;
+}
+
+/* grub form & label */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+    margin-bottom: 6px;
+}
+
+.requeired {
+    color: #e53935;
+    font-weight: bold;
+}
+
+/* penataan input texs,select,date,and textarep */
+.from-group input[type="text"],
+.from-group input[type="email"],
+.from-group input[type="tel"],
+.from-group input[type="date"],
+.from-group select,
+.from-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--secondary-color);
+    transition: var(--transition-fast);
+}
+
+/* efek highlight saat input diklik/fokus */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
 }
 
 /* penataan radio & checkbox */
-.radio-group, .checkbox-group {
+.radio-group, 
+.checkbox-group {
     margin-top: 8px;
 }
 
@@ -273,6 +337,7 @@ footer {
     margin-right: 20px;
     cursor: pointer;
     font-size: 0.95rem;
+    color: var(--secondary-color);
 }
 
 .checkbox-item {
@@ -280,13 +345,20 @@ footer {
     margin-bottom: 8px;
     cursor: pointer;
     font-size: 0.95rem;
+    color: var(--secondary-color);
+}
+
+.inline-label input,
+.checkbox-item input {
+    margin-right: 6px;
+    cursor: pointer;
 }
 
 /* tombol akal */
 .form-actions {
     display: flex;
     gap: 15px;
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 .btn-secondary {
@@ -297,6 +369,7 @@ footer {
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    font-size: 0.9rem;
     transition: var(--transition-fast);
 }
 
@@ -304,10 +377,51 @@ footer {
     background-color: #d0d0d0;
 }
 
+/* KOLOM KANAN : KASRTU INFORMASI STUDIO % PETA */
+.contact-info-card {
+    flex: 1 1 320px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-info-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid rgba(255, 255 ,255, 0.3);
+    padding-bottom: 8px;
+}
+
+.info-intro {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    opacity: 0.95;
+    line-height: 1.5;
+}
+
+.info-item {
+    margin-bottom: 18px;
+}
+
+.info-item strong {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 0.9rem;
+    margin: 0;
+    opacity: 0.92;
+    line-height: 1.5;
+}
 /* wadah google maps responsif */
 .map-container {
     border-radius: 8px;
     overflow: hidden;
-    margin-top: 8px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    margin-top: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    line-height: 0;
 }
