@@ -300,12 +300,12 @@ footer {
 }
 
 /* penataan input texs,select,date,and textarep */
-.from-group input[type="text"],
-.from-group input[type="email"],
-.from-group input[type="tel"],
-.from-group input[type="date"],
-.from-group select,
-.from-group textarea {
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
     width: 100%;
     padding: 10px 14px;
     font-family: inherit;

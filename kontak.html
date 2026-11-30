@@ -80,6 +80,25 @@
                                 </select>
                             </div>
                             <div class="form-group">
+                                <label>Link website acuan / referensi desain anda:</label>
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: 8px;">
+                                    Punya contoh website yang anda sukai?klik tombol tambah jika memiliki lebih dari 1
+                                    tautan acuan.
+                                </p>
+
+                                <!-- wadah penampung elemen inputan yang ditambahkan JS -->
+                                <div id="wadah-referensi">
+                                    <div class="dynamic-input-row" id="referensi-row-1">
+                                        <input type="url" name="referensi_link[]"
+                                            placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                                    </div>
+                                </div>
+
+                                <!-- tombol pemicu JavaScript tambahinputlink -->
+                                <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link
+                                    Acuan Lain</button>
+                            </div>
+                            <div class="form-group">
                                 <label>layanan tambahan (add-ons)</label>
                                 <div class="checkbox-group">
                                     <label class="checkbox-item">
@@ -109,7 +128,7 @@
                         </fieldset>
                         <div class="form-action">
                             <button type="submit" class="btn-primary">kirim pemesanan sekarang</button>
-                            <button type="reset" class="btn-secondary" >bersihkan formulir</button>
+                            <button type="reset" class="btn-secondary">bersihkan formulir</button>
                         </div>
                     </form>
                 </div>
@@ -146,11 +165,12 @@
             </div>
         </section>
     </main>
-     <footer>
-            <div class="container">
-                <p>&copy; 2026 poliban digicraft studio - hak cipta dilindungi undang-undang.</p>
-            </div>
-        </footer>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 poliban digicraft studio - hak cipta dilindungi undang-undang.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
