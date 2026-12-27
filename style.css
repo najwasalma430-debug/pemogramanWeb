@@ -475,3 +475,121 @@ footer {
 .btn-hapus:hover {
     background-color: #ffcdd2;
 }
+
+.card.text2 {
+    font-size: 0,9rem;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    text-align: justify;
+    color: #444444;                     
+    line-height: 1.7;                   
+    margin: 0;
+}
+
+.card-title2 {
+    font-size: 1.2rem;
+    column-gap: var(--secondary-color);
+    color: #222222;
+    letter-spacing: 1px;                
+    margin-top: 0;
+    margin-bottom: 12px;                
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.card-body2 {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    background-color: #ffffff;          
+    padding: 25px 30px;                 
+    border-radius: 12px;                
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    border-left: 5px solid #e91e63; 
+}
+
+.pengalaman-box {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 25px; 
+}
+
+.sub-judul {
+  font-weight: bold;
+  color: #222222;
+  font-size: 16px;
+  margin-top: 20px;    
+  margin-bottom: 8px;
+}
+
+.daftar-pengalaman {
+  padding-left: 20px;  
+  margin-top: 0;
+  color: #444444;
+  line-height: 1.6;
+}
+
+.daftar-pengalaman li {
+  margin-bottom: 6px;  /* Jarak antar baris poin agar tidak terlalu rapat */
+  text-align: justify; /* Rata kanan-kiri agar rapi sejajar */
+}
+
+/* 1. Wadah kartu putih seragam untuk Pendidikan, Skills, dan Contact */
+.box-section {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 25px;
+}
+
+/* 2. Desain Riwayat Pendidikan */
+.list-pendidikan {
+  list-style: none;      /* Menghilangkan titik bulat bawaan */
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-pendidikan li {
+  padding: 10px 0;
+  border-bottom: 1px dashed #e0e0e0; /* Garis putus-putus tipis antar sekolah */
+  color: #333333;
+}
+
+.list-pendidikan li:last-child {
+  border-bottom: none;   /* Menghilangkan garis pada item paling bawah */
+}
+
+.tahun {
+  color: #777777;
+  font-size: 14px;
+}
+
+/* 3. Desain Skills menjadi kotak kapsul (badges) yang berjajar rapi */
+.skills-badges {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;         /* Membuat item berjajar ke samping */
+  flex-wrap: wrap;       /* Otomatis turun ke bawah jika penuh */
+  gap: 10px;             /* Jarak antar kapsul skill */
+}
+
+.skills-badges li {
+  background-color: #f3f4f6;
+  color: #222222;
+  padding: 8px 16px;
+  border-radius: 20px;   /* Membuat bentuk kapsul melengkung */
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #e5e7eb;
+}
+
+/* 4. Desain bagian Contact */
+.contact-list p {
+  margin: 8px 0;
+  color: #444444;
+  font-size: 15px;
+}
